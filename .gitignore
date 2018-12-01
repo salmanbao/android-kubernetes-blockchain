@@ -55,7 +55,6 @@ typings/
 .yarn-integrity
 
 # dotenv environment variables file
-.env
 
 # next.js build output
 .next
@@ -115,3 +114,4 @@ google-services.json
 freeline.py
 freeline/
 freeline_project_description.json
+config.bat
